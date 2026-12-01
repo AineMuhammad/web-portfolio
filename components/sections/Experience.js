@@ -32,7 +32,7 @@ const roles = [
     ],
   },
   {
-    period: "APR 2024 - AUG 2025",
+    period: "APR 2024 - JUN 2026",
     org: "ALL3D",
     logo: "/Logos/ALL3D.png",
     title: "Lead Software Engineer",
