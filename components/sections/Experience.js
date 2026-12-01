@@ -63,6 +63,15 @@ const roles = [
     ],
   },
   {
+    period: "AUG 2026 - MAY 2027",
+    org: "SUNY Albany",
+    title: "Graduate Ambassador, Computer Science",
+    points: [
+      "Represent the CS graduate program; lead campus tours, orientation sessions and information events.",
+      "Mentor incoming domestic and international graduate students.",
+    ],
+  },
+  {
     period: "JAN 2026 - MAY 2026",
     org: "SUNY Albany",
     title: "Graduate Grader, Discrete Structures",

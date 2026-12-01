@@ -33,6 +33,42 @@ const reconstructionStack = ["Blender", "Unreal Engine", "Florence-2", "Meshy / 
 
 const otherProjects = [
   {
+    title: "Twirl — 3D Configurator SaaS",
+    body: "Merchants upload a GLB, choose which parts shoppers can customise (colours, optional parts, size sliders), set prices and rules, and publish versioned configurators with rollback. Shoppers get live pricing, share links, image downloads and quote requests through a one-line embed for any site.",
+    stack: "Next.js · React Three Fiber · Prisma · Postgres · Stripe · Cloudflare R2",
+    href: "https://github.com/AineMuhammad/twirl",
+  },
+  {
+    title: "Turntable — 3D Product Viewer",
+    body: "One TypeScript codebase that builds a drop-in <product-viewer> web component and a typed React component: GLB/glTF with Draco/Meshopt, material variants, hotspots, a promise-based camera API, HDR lighting and AR, at about 26 KB gzipped before three.js.",
+    stack: "TypeScript · three.js · Web Components · React",
+    href: "https://github.com/AineMuhammad/turntable-3d-viewer-kit",
+  },
+  {
+    title: "Facet — Embeddable 3D Configurator",
+    body: "PBR material swaps, parts and extras with a live price, shareable builds and AR on iPhone and Android. Store owners build products in a no-code admin and embed the configurator with one script tag and a postMessage API.",
+    stack: "Next.js · React Three Fiber · drei · glTF compression",
+    href: "https://github.com/AineMuhammad/facet-3d-configurator",
+  },
+  {
+    title: "Roomwright — 3D Room Planner",
+    body: "Draw walls on a 2D plan with grid and angle snapping while a 3D model updates live. A 31-piece real-size furniture catalog snaps to walls without overlapping; orbit, top-down and walk-through views; share links, PNG and priced CSV export.",
+    stack: "Next.js · React Three Fiber · Postgres",
+    href: "https://github.com/AineMuhammad/roomwright-room-planner",
+  },
+  {
+    title: "Liftoff — 3D Launch Pages",
+    body: "Four scroll-driven 3D landing-page templates (hardware, mobile app, SaaS, event). The 3D loads only after interaction, so pages score 94–100 on Lighthouse mobile, with static renders for reduced motion.",
+    stack: "React Three Fiber · GSAP ScrollTrigger · Next.js",
+    href: "https://github.com/AineMuhammad/liftoff-3d-launch-pages",
+  },
+  {
+    title: "Blast Radius — Test-Impact Selection",
+    body: "Given a patch to the sqlglot codebase, predicts which tests can fail and packs them across up to eight workers, using a per-test sys.monitoring tracer that maps every source line to the tests it can affect.",
+    stack: "Python · sys.monitoring · sqlglot",
+    href: "https://github.com/AineMuhammad/blast-radius",
+  },
+  {
     title: "Leaf Lab",
     body: "An interactive educational web app teaching kids photosynthesis through hands-on simulation — add CO₂ and water, charge sunlight, run the reaction, and watch glucose and oxygen come out the other side.",
     stack: "React · TypeScript · Vite · Tailwind CSS · Framer Motion",

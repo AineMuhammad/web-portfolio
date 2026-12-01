@@ -23,6 +23,16 @@ function ProjectCard({ p, className = "", style, refCb, ...rest }) {
       <h4 className="font-display font-medium tracking-tight text-lg mb-2">{p.title}</h4>
       <p className="text-dim text-sm leading-relaxed mb-3 line-clamp-5">{p.body}</p>
       <p className="text-xs font-normal tracking-[0.06em] text-dim mt-auto">{p.stack}</p>
+      {p.href && (
+        <a
+          href={p.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-xs mt-2 underline underline-offset-4 text-dim hover:text-[var(--text)] transition-colors"
+        >
+          View code
+        </a>
+      )}
     </div>
   );
 }

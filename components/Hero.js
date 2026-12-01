@@ -14,7 +14,8 @@ const navLinks = [
   { href: "#contact", label: "Contact" },
 ];
 
-const resumeHref = "/Resume/Resume.pdf";
+// Prefix with the GitHub Pages base path (/web-portfolio) like other raw asset paths.
+const resumeHref = `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/Resume/Ain_Muhammad_3D_Resume.pdf`;
 
 export default function Hero() {
   const sectionRef = useRef(null);

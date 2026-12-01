@@ -52,8 +52,8 @@ export default function Contact() {
             Building something spatial? Let&apos;s talk.
           </h2>
           <p className="text-dim max-w-lg mb-8 leading-relaxed">
-            Open to senior and lead roles in 3D systems, generative AI pipelines,
-            and full-stack engineering. Albany, NY, open to remote.
+            Open to full-time roles from January 2027 in 3D systems, generative AI
+            and full-stack engineering. Based in Albany, NY; open to relocation and remote.
           </p>
         </Reveal>
 
